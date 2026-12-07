@@ -40,6 +40,14 @@ quantifies how drilling outcomes move installed cost per MW and LCOE.
    equity/grant-funded exploration, then debt against a proven steam field —
    the model's per-well economics show why.
 
+## Update, December 2026
+
+Knowledge refresh against recent public reporting. The model and its results are unchanged; the full note with sources and caveats is in [docs/knowledge_update_2026-12.md](docs/knowledge_update_2026-12.md).
+
+- Fervo reports Cape Station well costs well below the learning case here, and drilling times cut by about 70%. These are company figures from secondary reports.
+- Kenya's Menengai field reports 24 of 43 steam wells tested as producers so far, which is closer to the 55% poor-resource case than to the 74% global base. This is a lower bound, because not every well has been tested.
+- A court order paused Phase II drilling at Menengai in December 2025. The outcome was not found.
+
 ## Model structure
 
 Single script, no dependencies beyond pandas/numpy/matplotlib:
